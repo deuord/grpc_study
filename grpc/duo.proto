@@ -1,0 +1,21 @@
+syntax = "proto3"; // 指定proto版本
+// 指定golang包名
+option go_package = "./grpc/duo_grpc"; //输出目录及包名
+
+service VideoService {
+  rpc Look(TypeRequest) returns (TypeResponse){}
+}
+
+message TypeRequest{
+  string name = 1;
+
+}
+
+message TypeResponse {
+  string name = 1;
+
+}
+
+service OrderService {
+  rpc Buy(TypeRequest) returns (TypeResponse){}
+}

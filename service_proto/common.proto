@@ -1,0 +1,16 @@
+syntax = "proto3"; // 指定proto版本
+package proto;
+option go_package = "/proto"; //输出目录及包名
+
+
+
+
+message Request{
+string name = 1;
+
+    }
+
+message Response {
+  string name = 1;
+
+}

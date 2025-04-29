@@ -1,0 +1,17 @@
+syntax = "proto3"; // 指定proto版本
+option go_package = "/proto"; //输出目录及包名
+
+// 普通rpc
+service Simple {
+  rpc Fun(Request) returns (Response)
+}
+
+message Request {
+  string name = 1;
+}
+
+message Response {
+  int32 code = 1;
+  string msg = 2;
+}
+

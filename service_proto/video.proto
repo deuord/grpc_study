@@ -1,0 +1,10 @@
+syntax = "proto3"; // 指定proto版本
+package proto;
+option go_package = "/proto"; //输出目录及包名
+import "common.proto";
+
+service VideoService{
+  rpc Look(Request) returns (Response) {}
+}
+
+//protoc -I .\service_proto --go_out=./service_proto --go-grpc_out=./service_proto .\service_proto\video.proto
